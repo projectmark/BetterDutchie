@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="BetterDutchie logo" width="108" height="108" />
+<img src="assets/logo.png" alt="BetterDutchie-logo" width="108" height="108" />
 
 # BetterDutchie
 
@@ -27,15 +27,15 @@
 
 ---
 
-**BetterDutchie** helpt je om Nederlandse documentatie, foutmeldingen, UI-teksten en berichten helder te schrijven en te verbeteren. De plugin vervangt onnodig Engels, AI-stijl, passieve zinnen, lange zinnen en vaagheid door direct en verzorgd Nederlands.
+**BetterDutchie** helpt je Nederlandse documentatie, foutmeldingen, UI-teksten en berichten helder te schrijven en te verbeteren. De plugin vervangt onnodig Engels, AI-stijl, passieve zinnen, lange zinnen en vaagheid door direct en verzorgd Nederlands.
 
 > [!IMPORTANT]
-> **AI-ontwikkeling Disclaimer:** BetterDutchie is hoofdzakelijk ontwikkeld met behulp van AI (**Antigravity**). AI-gegenereerde tekst en scripts kunnen fouten of onbedoelde wijzigingen bevatten. Controleer herschreven teksten en wijzigingen altijd zelf voordat je ze publiceert. De ontwikkelaar aanvaardt geen aansprakelijkheid voor fouten of gegevensverlies door het gebruik van deze plugin.
+> **Disclaimer AI-ontwikkeling:** BetterDutchie is hoofdzakelijk ontwikkeld met AI (**Antigravity**). AI-gegenereerde tekst en scripts kunnen fouten of onbedoelde wijzigingen bevatten. Controleer herschreven teksten en wijzigingen altijd zelf voordat je ze publiceert. De ontwikkelaar aanvaardt geen aansprakelijkheid voor fouten of gegevensverlies door het gebruik van deze plugin.
 
 ## 🌟 Highlights
 
 - **37 praktische schrijfregels:** direct toepasbaar voor documentatie, UI-teksten, foutmeldingen, e-mails en commitberichten
-- **Automatische skill en `/dutchie-improve`:** werkt op de achtergrond bij nieuw schrijfwerk en gerichte redactie met één command
+- **Automatische skill en `/dutchie-improve`:** werkt automatisch bij nieuw schrijfwerk en redigeert gericht met één commando
 - **Veilige bewerking:** behoudt codeblokken, commando's, paden, sleutels, URL's en feitelijke betekenis
 - **Bevestiging bij grotere projecten:** toont eerst een bestandslijst zodra `/dutchie-improve` meer dan drie bestanden vindt
 - **Respecteert je projectstijl:** regels in `AGENTS.md`, `GEMINI.md` en de bestaande aanspreekvorm ('u' of 'je') gaan altijd voor
@@ -47,11 +47,11 @@ Veel Nederlandse handleidingen en door AI geschreven teksten zitten vol Engels j
 
 | Onderdeel | Pad | Omschrijving |
 | :--- | :--- | :--- |
-| **Automatische skill** | `skills/dutch-style-guide/` | Activeert zodra je Nederlandse tekst schrijft, vertaalt of redigeert |
-| **Slash-command** | `skills/dutchie-improve/` | Loopt met `/dutchie-improve` Nederlandse teksten na en herschrijft ze |
+| **Automatische skill** | `skills/dutch-style-guide/` | Schakelt automatisch in zodra je Nederlandse tekst schrijft, vertaalt of redigeert |
+| **Slashcommando** | `skills/dutchie-improve/` | Loopt met `/dutchie-improve` Nederlandse teksten na en herschrijft ze |
 | **Installatiescripts** | `scripts/` | Installatie en synchronisatie voor Windows, macOS en Linux |
-| **Icoon** | `assets/logo.png` | Fluent Design 2-icoon voor de plugin-weergave in Antigravity |
-| **Licentie & bronnen** | `LICENSE`, `NOTICE.md` | CC BY 4.0-licentie en volledig overzicht van bronvermelding en wijzigingen |
+| **Icoon** | `assets/logo.png` | Fluent Design 2-icoon voor de pluginweergave in Antigravity |
+| **Licentie en bronnen** | `LICENSE`, `NOTICE.md` | CC BY 4.0-licentie en overzicht van bronvermelding en wijzigingen |
 
 ### ✍️ Auteurs
 
@@ -60,7 +60,7 @@ Veel Nederlandse handleidingen en door AI geschreven teksten zitten vol Engels j
 
 ## 🚀 Gebruik
 
-Roep `/dutchie-improve` aan in Antigravity, of schrijf gewoon in het Nederlands met de plugin actief.
+Roep `/dutchie-improve` aan in Antigravity of schrijf in het Nederlands terwijl de plugin actief is.
 
 ```text
 /dutchie-improve
@@ -88,22 +88,22 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\install-plugin.ps1
 chmod +x ./scripts/install-plugin.sh && ./scripts/install-plugin.sh
 ```
 
-Wil je de plugin bijwerken na een update? Voer hetzelfde commando opnieuw uit. Open **Customizations → Plugins** in Antigravity om **BetterDutchie** te bekijken, uit te schakelen of te verwijderen. Als de plugin nog niet zichtbaar is, heropen de weergave of herstart de app.
+Wil je de plugin bijwerken? Voer hetzelfde commando opnieuw uit. Open **Customizations → Plugins** in Antigravity om **BetterDutchie** te bekijken, uit te schakelen of te verwijderen. Is de plugin nog niet zichtbaar? Open de weergave dan opnieuw of start de app opnieuw op.
 
 **Systeemvereisten:** Antigravity en PowerShell (Windows) of Bash (macOS/Linux).
 
 ## 💭 Feedback en bijdragen
 
-Vragen, ideeën of een fout gevonden? Deel ze via [Discussions](https://github.com/projectmark/BetterDutchie/discussions) of open een melding in [Issues](https://github.com/projectmark/BetterDutchie/issues). Bijdragen zijn welkom via een pull request.
+Vragen, ideeën of een fout gevonden? Deel ze via [Discussions](https://github.com/projectmark/BetterDutchie/discussions) of open een melding in [Issues](https://github.com/projectmark/BetterDutchie/issues). Bijdragen zijn welkom via een wijzigingsverzoek (pull request).
 
 ## Licentie
 
-Dit project valt onder de **Creative Commons Attribution 4.0 International License (CC BY 4.0)** — zie [LICENSE](LICENSE) voor de licentietekst en [NOTICE.md](NOTICE.md) voor het volledige bronvermeldings- en wijzigingsoverzicht.
+Dit project valt onder de **Creative Commons Attribution 4.0 International License (CC BY 4.0)**. Zie [LICENSE](LICENSE) voor de licentietekst en [NOTICE.md](NOTICE.md) voor de bronvermelding en het overzicht van wijzigingen.
 
 ### Belangrijkste wijzigingen ten opzichte van het origineel
 
 - verpakt als Antigravity-plugin met `plugin.json`, Fluent Design 2-icoon en installatiescripts voor Windows, macOS en Linux
-- command `/dutchie-improve` toegevoegd voor gerichte en projectbrede tekstverbetering, met bevestiging bij meer dan drie bestanden
+- commando `/dutchie-improve` toegevoegd voor gerichte en projectbrede tekstverbetering, met bevestiging bij meer dan drie bestanden
 - kapotte Windows-symlink voor `dutch-style-guide.md` vervangen door het volledige, ongewijzigde referentiebestand
 - verwijzingen naar `CLAUDE.md` vervangen door algemene projectregels (`AGENTS.md`, `GEMINI.md` of gebruikerswensen)
 - redigeervolgorde uit `fabric-pattern/system.md` opgenomen als vaste werkwijze

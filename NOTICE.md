@@ -17,17 +17,18 @@ Dit document geeft de volledige bronvermelding en het overzicht van wijzigingen 
 
 ### Bewerkt ten opzichte van het origineel
 
-- `skills/dutch-style-guide/SKILL.md` — bewerkt vanuit de originele skill en de redigeerstappen uit `fabric-pattern/system.md`:
-  - verwijzingen naar `CLAUDE.md` vervangen door algemene projectinstructies (`AGENTS.md`, `GEMINI.md` of expliciete gebruikerswensen);
-  - relatieve verwijzing aangepast naar `references/dutch-style-guide.md`;
-  - redigeervolgorde opgenomen als vaste werkwijze;
-  - eigen tekst aangescherpt volgens de 37 regels (kortere zinnen, geen overbodig Engels en enkele aanhalingstekens bij voorbeelden);
-  - vermelding van de oorspronkelijke auteur en onafhankelijke bewerking toegevoegd.
+- `skills/dutch-style-guide/SKILL.md` — herschreven tot een compacte Antigravity-verdiepingsskill op basis van de originele skill en `fabric-pattern/system.md`:
+  - verwijzingen naar `CLAUDE.md` vervangen door Antigravity-projectinstructies (`AGENTS.md`, `GEMINI.md` en gebruikerswensen);
+  - frontmatter en inhoud ingekort en naar het Nederlands omgezet voor lager tokenverbruik per turn;
+  - IT- en AI-vertaaltabel en genummerd overzicht van alle 37 regels gecomprimeerd;
+  - sectiegerichte index met exacte regelbereiken (`StartLine`–`EndLine`) toegevoegd naar `references/dutch-style-guide.md`, zodat het volledige referentiebestand nooit onnodig in de context hoeft te worden geladen;
+  - vermelding van de oorspronkelijke auteur en onafhankelijke bewerking opgenomen.
 
 ### Nieuw gemaakt door Mark Tapking (2026)
 
-- `plugin.json` — manifest voor Antigravity
-- `skills/dutchie-improve/SKILL.md` — het command `/dutchie-improve`
+- `plugin.json` — manifest voor Google Antigravity
+- `rules/AGENTS.md` — compacte, altijd-actieve Nederlandse basisregels met strikte scope voor Antigravity
+- `skills/dutchie-improve/SKILL.md` — gebatchte redigeerskill `/dutchie-improve` zonder dubbele referentie-reads
 - `assets/logo.png` — Fluent Design 2-icoon voor de plugin
 - `scripts/install-plugin.ps1` — installatiescript voor Windows (PowerShell)
 - `scripts/install-plugin.sh` — installatiescript voor macOS en Linux

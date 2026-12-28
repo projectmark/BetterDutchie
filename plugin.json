@@ -1,13 +1,14 @@
 {
   "name": "better-dutchie",
   "displayName": "BetterDutchie",
-  "description": "Onafhankelijke Antigravity-plugin die Nederlandse teksten verbetert volgens 37 praktische regels van Taaladvies.net, de Rijksoverheid en de Europese Commissie. Gebaseerd op lboshuizen/dutch-style-guide (CC BY 4.0).",
-  "version": "0.2.0",
+  "description": "Nederlandse taalondersteuning voor Google Antigravity volgens 37 praktische schrijfregels van Taaladvies.net, de Rijksoverheid en de Europese Commissie. Gebaseerd op lboshuizen/dutch-style-guide (CC BY 4.0).",
+  "version": "0.3.0",
   "author": "Mark Tapking",
+  "repository": "https://github.com/projectmark/BetterDutchie",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
+    "/dutchie-improve README.md",
     "/dutchie-improve",
-    "Verbeter deze Nederlandse tekst volgens de stijlgids",
-    "Controleer onze README en foutmeldingen op onnodig Engels en passieve zinnen"
+    "Herschrijf deze Nederlandse tekst helder, actief en zonder onnodig Engels"
   ]
 }

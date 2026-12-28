@@ -26,6 +26,7 @@ $includeItems = @(
     'LICENSE',
     'NOTICE.md',
     'assets',
+    'rules',
     'skills'
 )
 

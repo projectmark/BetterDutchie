@@ -18,6 +18,7 @@ INCLUDE_ITEMS=(
   "LICENSE"
   "NOTICE.md"
   "assets"
+  "rules"
   "skills"
 )
 

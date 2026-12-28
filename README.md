@@ -4,11 +4,11 @@
 
 # BetterDutchie
 
-**De Antigravity-plugin voor helder, beknopt en natuurlijk Nederlands.**  
+**De Google Antigravity-plugin voor helder, beknopt en natuurlijk Nederlands.**  
 37 praktische schrijfregels gebaseerd op **Taaladvies.net**, de **Rijksoverheid** en de **Europese Commissie**.
 
 <p>
-  <img src="https://img.shields.io/badge/versie-0.2.0-0F6CBD?style=flat-square" alt="Versie 0.2.0" />
+  <img src="https://img.shields.io/badge/versie-0.3.0-0F6CBD?style=flat-square" alt="Versie 0.3.0" />
   <img src="https://img.shields.io/badge/Antigravity-plugin-0F6CBD?style=flat-square" alt="Antigravity-plugin" />
   <img src="https://img.shields.io/badge/Regels-37-E8702A?style=flat-square" alt="37 schrijfregels" />
   <img src="https://img.shields.io/badge/Taal-Nederlands-0078D4?style=flat-square" alt="Nederlands" />
@@ -27,40 +27,45 @@
 
 ---
 
-**BetterDutchie** helpt je Nederlandse documentatie, foutmeldingen, UI-teksten en berichten helder te schrijven en te verbeteren. De plugin vervangt onnodig Engels, AI-stijl, passieve zinnen, lange zinnen en vaagheid door direct en verzorgd Nederlands.
+**BetterDutchie** ondersteunt Nederlands taalgebruik in **Google Antigravity** — van chatantwoorden en commitberichten tot documentatie, foutmeldingen en UI-teksten. De plugin vervangt onnodig Engels, AI-stijl, passieve zinnen, lange zinnen en vaagheid door direct en verzorgd Nederlands.
 
 > [!IMPORTANT]
-> **Disclaimer AI-ontwikkeling:** BetterDutchie is hoofdzakelijk ontwikkeld met AI (**Antigravity**). AI-gegenereerde tekst en scripts kunnen fouten of onbedoelde wijzigingen bevatten. Controleer herschreven teksten en wijzigingen altijd zelf voordat je ze publiceert. De ontwikkelaar aanvaardt geen aansprakelijkheid voor fouten of gegevensverlies door het gebruik van deze plugin.
+> **Disclaimer AI-ontwikkeling:** BetterDutchie is hoofdzakelijk ontwikkeld met AI (**Google Antigravity**). AI-gegenereerde tekst en scripts kunnen fouten of onbedoelde wijzigingen bevatten. Controleer herschreven teksten en wijzigingen altijd zelf voordat je ze publiceert. De ontwikkelaar aanvaardt geen aansprakelijkheid voor fouten of gegevensverlies door het gebruik van deze plugin.
 
 ## 🌟 Highlights
 
-- **37 praktische schrijfregels:** direct toepasbaar voor documentatie, UI-teksten, foutmeldingen, e-mails en commitberichten
-- **Automatische skill en `/dutchie-improve`:** werkt automatisch bij nieuw schrijfwerk en redigeert gericht met één commando
-- **Veilige bewerking:** behoudt codeblokken, commando's, paden, sleutels, URL's en feitelijke betekenis
-- **Bevestiging bij grotere projecten:** toont eerst een bestandslijst zodra `/dutchie-improve` meer dan drie bestanden vindt
-- **Respecteert je projectstijl:** regels in `AGENTS.md`, `GEMINI.md` en de bestaande aanspreekvorm ('u' of 'je') gaan altijd voor
-- **Lichte opzet:** de volledige stijlgids laadt alleen wanneer dat nodig is
+- **37 praktische schrijfregels:** direct toepasbaar voor chatantwoorden, documentatie, UI-teksten, foutmeldingen, e-mails en commits
+- **Zuinig met tokens (drielaagse opzet):** compacte basisregels werken zonder extra tool-aanroepen, terwijl verdieping en voorbeelden alleen per sectie laden
+- **Direct actief én `/dutchie-improve`:** ondersteunt nieuw Nederlands schrijfwerk automatisch en redigeert bestaande teksten gericht op commando
+- **Veilige bewerking:** laat Engelstalige projecten, codeblokken, commando's, paden, sleutels, URL's en feitelijke betekenis ongemoeid
+- **Bevestiging bij grotere projecten:** vraagt eerst bevestiging via een keuzekaart zodra `/dutchie-improve` meer dan drie bestanden vindt
+- **Respecteert je projectstijl:** regels in `AGENTS.md`, `GEMINI.md` en de gekozen aanspreekvorm ('u' of 'je') gaan altijd voor
 
 ## ℹ️ Overzicht
 
-Veel Nederlandse handleidingen en door AI geschreven teksten zitten vol Engels jargon, passieve zinnen en overbodige woorden. BetterDutchie bundelt officiële Nederlandse schrijfadviezen in een compacte Antigravity-plugin. Zo schrijf je sneller helder en consequent Nederlands, zonder dikke handboeken door te spitten.
+Veel Nederlandstalige AI-teksten en handleidingen bevatten Engels jargon, passieve constructies en lege superlatieven. BetterDutchie bundelt officiële Nederlandse schrijfadviezen in een drielaagse Antigravity-plugin die nauwelijks tokens kost:
+
+1. **Altijd-actieve kern (`rules/AGENTS.md`):** bewaakt Nederlands taalgebruik direct bij elk Nederlandstalig antwoord, zonder extra leesstappen of vertraging.
+2. **Compacte skills (`skills/`):** bieden vertaaltabellen voor IT-termen en een gebatchte redigeerworkflow voor `/dutchie-improve`.
+3. **Sectiegerichte naslag (`references/`):** het volledige naslagwerk (~26 KB) wordt nooit in zijn geheel geladen, maar alleen per regelbereik geraadpleegd wanneer dat echt nodig is.
 
 | Onderdeel | Pad | Omschrijving |
 | :--- | :--- | :--- |
-| **Automatische skill** | `skills/dutch-style-guide/` | Schakelt automatisch in zodra je Nederlandse tekst schrijft, vertaalt of redigeert |
-| **Slashcommando** | `skills/dutchie-improve/` | Loopt met `/dutchie-improve` Nederlandse teksten na en herschrijft ze |
+| **Basisregels** | `rules/AGENTS.md` | Compacte, altijd-actieve kern van de 37 regels (alleen actief bij Nederlandse tekst voor mensen) |
+| **Verdiepingsskill** | `skills/dutch-style-guide/` | IT-vertaaltabel, overzicht van alle 37 regels en sectiegerichte verwijzingen op regelnummer |
+| **Redigeerskill** | `skills/dutchie-improve/` | Loopt met `/dutchie-improve` Nederlandse teksten en projectbestanden gebatcht na |
 | **Installatiescripts** | `scripts/` | Installatie en synchronisatie voor Windows, macOS en Linux |
-| **Icoon** | `assets/logo.png` | Fluent Design 2-icoon voor de pluginweergave in Antigravity |
-| **Licentie en bronnen** | `LICENSE`, `NOTICE.md` | CC BY 4.0-licentie en overzicht van bronvermelding en wijzigingen |
+| **Icoon** | `assets/logo.png` | Fluent Design 2-icoon voor het pluginoverzicht in Antigravity |
+| **Licentie en bronnen** | `LICENSE`, `NOTICE.md` | CC BY 4.0-licentie, bronvermelding en overzicht van wijzigingen |
 
 ### ✍️ Auteurs
 
-- [Mark Tapking](https://github.com/projectmark) — BetterDutchie Antigravity-plugin en uitbreidingen
+- [Mark Tapking](https://github.com/projectmark) — BetterDutchie Antigravity-plugin en token-efficiënte architectuur
 - [Leon Boshuizen](https://github.com/lboshuizen) — originele [*Dutch Style Guide*](https://github.com/lboshuizen/dutch-style-guide) (versie `1.1.1`, commit `f8cc344`, 23 oktober 2025)
 
 ## 🚀 Gebruik
 
-Roep `/dutchie-improve` aan in Antigravity of schrijf in het Nederlands terwijl de plugin actief is.
+Zodra de plugin actief is, past Antigravity de Nederlandse basisregels automatisch toe op Nederlandstalige antwoorden en teksten. Gebruik daarnaast `/dutchie-improve` voor gerichte tekstredactie:
 
 ```text
 /dutchie-improve
@@ -70,11 +75,11 @@ Roep `/dutchie-improve` aan in Antigravity of schrijf in het Nederlands terwijl 
 
 - **`/dutchie-improve`** — zoekt Nederlandse documentatie, foutmeldingen en UI-teksten in het actieve project en vraagt bevestiging bij meer dan drie bestanden
 - **`/dutchie-improve README.md`** — controleert en herschrijft alleen `README.md`
-- **`/dutchie-improve <tekst>`** — herschrijft losse tekst direct en noemt de belangrijkste wijzigingen (bijvoorbeeld van *'De performance wordt significant verbeterd door deze update.'* naar *'Deze update maakt de app sneller.'*)
+- **`/dutchie-improve <tekst>`** — herschrijft losse tekst direct zonder extra tool-aanroepen en vat de wijzigingen kort samen (bijvoorbeeld van *'De performance wordt significant verbeterd door deze update.'* naar *'Deze update maakt de app sneller.'*)
 
 ## ⬇️ Installatie
 
-Voer vanuit de BetterDutchie-map het installatiescript voor jouw systeem uit. Daarna werkt de plugin in al je Antigravity-projecten.
+Voer vanuit de BetterDutchie-map het installatiescript voor jouw besturingssysteem uit. Daarna werkt de plugin in al je Antigravity-projecten.
 
 ### Windows (PowerShell)
 
@@ -88,9 +93,9 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\install-plugin.ps1
 chmod +x ./scripts/install-plugin.sh && ./scripts/install-plugin.sh
 ```
 
-Wil je de plugin bijwerken? Voer hetzelfde commando opnieuw uit. Open **Customizations → Plugins** in Antigravity om **BetterDutchie** te bekijken, uit te schakelen of te verwijderen. Is de plugin nog niet zichtbaar? Open de weergave dan opnieuw of start de app opnieuw op.
+Wil je de plugin bijwerken? Voer hetzelfde commando opnieuw uit. Open **Customizations → Plugins** in Antigravity om **BetterDutchie** te bekijken, in of uit te schakelen of te verwijderen. Zie je een nieuwe installatie nog niet in het overzicht? Vernieuw de weergave of herstart de app.
 
-**Systeemvereisten:** Antigravity en PowerShell (Windows) of Bash (macOS/Linux).
+**Systeemvereisten:** Google Antigravity en PowerShell (Windows) of Bash (macOS/Linux).
 
 ## 💭 Feedback en bijdragen
 
@@ -102,12 +107,12 @@ Dit project valt onder de **Creative Commons Attribution 4.0 International Licen
 
 ### Belangrijkste wijzigingen ten opzichte van het origineel
 
-- verpakt als Antigravity-plugin met `plugin.json`, Fluent Design 2-icoon en installatiescripts voor Windows, macOS en Linux
-- commando `/dutchie-improve` toegevoegd voor gerichte en projectbrede tekstverbetering, met bevestiging bij meer dan drie bestanden
+- verpakt als native Google Antigravity-plugin met `plugin.json`, Fluent Design 2-icoon en installatiescripts voor Windows, macOS en Linux
+- drielaagse opzet toegevoegd (`rules/AGENTS.md`, compacte skills en sectiegerichte regelbereiken) om extra turns en tokenverbruik sterk te beperken
+- redigeerskill `/dutchie-improve` toegevoegd met parallelle bestandsverwerking en bevestiging bij meer dan drie bestanden
 - kapotte Windows-symlink voor `dutch-style-guide.md` vervangen door het volledige, ongewijzigde referentiebestand
-- verwijzingen naar `CLAUDE.md` vervangen door algemene projectregels (`AGENTS.md`, `GEMINI.md` of gebruikerswensen)
-- redigeervolgorde uit `fabric-pattern/system.md` opgenomen als vaste werkwijze
-- eigen tekst opgeschoond volgens de 37 regels
+- verwijzingen naar `CLAUDE.md` vervangen door Antigravity-projectregels (`AGENTS.md`, `GEMINI.md` en gebruikerswensen)
+- eigen teksten en beschrijvingen geschreven in het Nederlands volgens de 37 regels
 
 BetterDutchie is een onafhankelijke bewerking en is niet gemaakt, beoordeeld of goedgekeurd door Leon Boshuizen, de Nederlandse Taalunie, de Rijksoverheid of de Europese Commissie.
 

@@ -145,7 +145,7 @@ Wil je de plugin bijwerken? Voer hetzelfde commando opnieuw uit. Open **Customiz
 
 **BetterDutchie** gebruikt in Claude Code dezelfde `rules/AGENTS.md` en gedeelde `skills/` als in Antigravity — zonder dubbele definities. De `SessionStart`-hook injecteert de kernregels direct bij het starten, wissen of comprimeren van een sessie (niet dubbel bij hervatten). De redigeerskill roep je handmatig op via `/better-dutchie:dutchie-improve`; de verdiepingsskill `dutch-style-guide` laadt alleen op de achtergrond bij lange teksten, vragen op regelnummer of twijfel over leenwoorden.
 
-**Vereiste:** `node` (Node.js) in je `PATH` voor de opstarthaak.
+**Runtime opstarthaak:** gebruikt automatisch `node`, `python3`/`python` of PowerShell (op Windows) en faalt stil als geen van deze runtimes beschikbaar is.
 
 #### Direct installeren (Claude Code `v2.1.337` of nieuwer)
 
@@ -188,8 +188,8 @@ Wil je een lichte, altijd-actieve variant in een chat-app? Plak onderstaand blok
 - **Scope:** alleen actief bij Nederlandstalige tekst voor mensen; negeer bij andere talen en wijzig nooit code, identifiers, sleutels, commando's, paden, URL's of feitelijke betekenis. Respecteer de gekozen aanspreekvorm (`u` of `je`, nooit mengen).
 - **Nederlands boven Engels:** vervang onnodige leenwoorden (`prestaties`, `bijwerken`, `controleren`, `oplossen`, `opnieuw proberen`); behoud eigennamen en ingeburgerde termen (`app`, `database`, `e-mail`, `plugin`, `software`, `website`).
 - **Concreet en neutraal:** schrap AI-taal, superlatieven en aanloopzinnen (*robuust*, *naadloos*, *uitgebreid*, *significant*, *het is belangrijk om te vermelden dat*) en vaagheid (*diverse*, *aspecten*, *zaken*, *etc.*).
-- **Actief en kort:** schrijf actief, houd onderwerp en persoonsvorm bij elkaar, vermijd geneste bijzinnen, één gedachte per alinea, gemiddeld 15–20 woorden per zin (max. ~25), inclusief en met uitleg bij afkortingen.
-- **Notatie (Groene Boekje):** minimale hoofdletters; geen komma vóór `en` (tenzij bij verwarring); enkele quotes `'...'`; getallen t/m twaalf voluit, vanaf 13 in cijfers (`1.000`); `21 oktober 2025`; `14.30 uur`; `€ 1,50`; opsommingen zonder `;` (kleine letter bij zinsdeel, punt bij volzin).
+- **Actief en kort:** schrijf actief, houd onderwerp en persoonsvorm bij elkaar, gebruik verbindingswoorden spaarzaam, vermijd geneste bijzinnen, één gedachte per alinea, gemiddeld 15–20 woorden per zin (max. ~25), inclusief en met uitleg bij afkortingen.
+- **Notatie (Groene Boekje):** minimale hoofdletters; geen komma vóór `en` (tenzij bij verwarring); dubbele punt alleen vóór opsomming of toelichting; enkele quotes `'...'`; getallen t/m twaalf voluit, vanaf 13 in cijfers (`1.000`, rangtelwoorden `1e`, `2e`); `21 oktober 2025`; `14.30 uur`; `€ 1,50`; opsommingen zonder `;` (kleine letter bij zinsdeel, punt bij volzin); vermeld de bron bij overname.
 - **Regel 36:** voeg geen ongevraagde AI-vermeldingen toe.
 ```
 

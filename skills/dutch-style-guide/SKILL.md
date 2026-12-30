@@ -1,11 +1,13 @@
 ---
 name: dutch-style-guide
-description: Schrijf en redigeer helder Nederlands (documentatie, UI-teksten, foutmeldingen, commits) volgens 37 regels van Taaladvies.net, Rijksoverheid en EC.
+description: Verdiepende naslag, IT-vertaaltabel en overzicht van alle 37 Nederlandse schrijfregels (Taaladvies.net, Rijksoverheid, EC). Gebruik alleen bij lange teksten, vragen op regelnummer, twijfel over lastige leenwoorden of workflows die expliciet naar dutch-style-guide verwijzen — niet bij gewone chatantwoorden, korte bewerkingen of losse commits (kernregels staan al actief in rules/AGENTS.md).
+disable-slash-command: true
+user-invocable: false
 ---
 
 # Nederlandse Stijlgids — Verdieping (37 regels)
 
-Onafhankelijke Antigravity-bewerking op basis van [lboshuizen/dutch-style-guide](https://github.com/lboshuizen/dutch-style-guide) door Leon Boshuizen (CC BY 4.0). De dagelijkse kernregels staan al in `rules/AGENTS.md`; gebruik deze skill voor langere teksten, lastige vertalingen en gerichte naslag.
+Onafhankelijke bewerking op basis van [lboshuizen/dutch-style-guide](https://github.com/lboshuizen/dutch-style-guide) door Leon Boshuizen (CC BY 4.0). De dagelijkse kernregels zijn al actief via `rules/AGENTS.md` (en via de `SessionStart`-hook in Claude Code); gebruik deze skill voor langere teksten, lastige vertalingen en gerichte naslag.
 
 ## Veelvoorkomende IT- en AI-vertalingen
 
@@ -35,14 +37,14 @@ Behoud eigennamen (OAuth2, Redis, Git, WinUI 3), ingeburgerde termen (`app`, `da
 
 ## Gerichte naslag (lees nooit het hele referentiebestand)
 
-Lees [dutch-style-guide.md](./references/dutch-style-guide.md) **nooit volledig** (~26 KB). Roep `read_file` met `StartLine` en `EndLine` alleen aan voor de sectie waarover je voorbeelden zoekt:
+Lees [dutch-style-guide.md](./references/dutch-style-guide.md) **nooit volledig** (~26 KB). Lees uitsluitend het benodigde regelbereik (bijvoorbeeld met `StartLine`/`EndLine` of `offset`/`limit`) voor de sectie waarover je voorbeelden zoekt:
 
-- **Algemene principes (1–6):** `StartLine: 94`, `EndLine: 198`
-- **Toon en stijl (7–11):** `StartLine: 199`, `EndLine: 246`
-- **Woordkeuze en leenwoorden (12–14):** `StartLine: 247`, `EndLine: 297`
-- **Zinsbouw (15–17):** `StartLine: 298`, `EndLine: 337`
-- **Interpunctie en hoofdletters (18–22):** `StartLine: 338`, `EndLine: 388`
-- **Cijfers, datum, tijd en valuta (23–27):** `StartLine: 389`, `EndLine: 451`
-- **Opsommingen en citaten (28–32):** `StartLine: 452`, `EndLine: 494`
-- **AI en digitale toepassing (33–37):** `StartLine: 495`, `EndLine: 551`
-- **Bijlage A — Domeinvoorbeelden (commits, PR's, UI, README, API, e-mail, releases):** `StartLine: 552`, `EndLine: 696`
+- **Algemene principes (1–6):** regels `94–198`
+- **Toon en stijl (7–11):** regels `199–246`
+- **Woordkeuze en leenwoorden (12–14):** regels `247–297`
+- **Zinsbouw (15–17):** regels `298–337`
+- **Interpunctie en hoofdletters (18–22):** regels `338–388`
+- **Cijfers, datum, tijd en valuta (23–27):** regels `389–451`
+- **Opsommingen en citaten (28–32):** regels `452–494`
+- **AI en digitale toepassing (33–37):** regels `495–551`
+- **Bijlage A — Domeinvoorbeelden (commits, PR's, UI, README, API, e-mail, releases):** regels `552–696`

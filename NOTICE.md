@@ -17,21 +17,29 @@ Dit document geeft de volledige bronvermelding en het overzicht van wijzigingen 
 
 ### Bewerkt ten opzichte van het origineel
 
-- `skills/dutch-style-guide/SKILL.md` — herschreven tot een compacte Antigravity-verdiepingsskill op basis van de originele skill en `fabric-pattern/system.md`:
-  - verwijzingen naar `CLAUDE.md` vervangen door Antigravity-projectinstructies (`AGENTS.md`, `GEMINI.md` en gebruikerswensen);
+- `skills/dutch-style-guide/SKILL.md` — herschreven tot een compacte, platformonafhankelijke verdiepingsskill op basis van de originele skill en `fabric-pattern/system.md`:
+  - `CLAUDE.md` behouden naast `AGENTS.md`, `GEMINI.md` en gebruikerswensen voor zowel Antigravity als Claude Code;
   - frontmatter en inhoud ingekort en naar het Nederlands omgezet voor lager tokenverbruik per turn;
   - IT- en AI-vertaaltabel en genummerd overzicht van alle 37 regels gecomprimeerd;
   - sectiegerichte index met exacte regelbereiken (`StartLine`–`EndLine`) toegevoegd naar `references/dutch-style-guide.md`, zodat het volledige referentiebestand nooit onnodig in de context hoeft te worden geladen;
+  - frontmatter afgeschermd (`disable-slash-command: true`, `user-invocable: false`) en triggerbeschrijving aangescherpt tegen onnodige activaties;
   - vermelding van de oorspronkelijke auteur en onafhankelijke bewerking opgenomen.
 
 ### Nieuw gemaakt door Mark Tapking (2026)
 
 - `plugin.json` — manifest voor Google Antigravity
-- `rules/AGENTS.md` — compacte, altijd-actieve Nederlandse basisregels met strikte scope voor Antigravity
-- `skills/dutchie-improve/SKILL.md` — gebatchte redigeerskill `/dutchie-improve` zonder dubbele referentie-reads
+- `.claude-plugin/plugin.json` — manifest voor Claude Code (gebruikt gedeelde `skills/` en `claude-hooks/hooks.json`)
+- `.claude-plugin/marketplace.json` — enkele-plugin marketplace voor Claude Code ouder dan `v2.1.337`
+- `claude-hooks/hooks.json` en `claude-hooks/session-start.mjs` — `SessionStart`-hook die `rules/AGENTS.md` bij sessiestart, wissen of comprimeren injecteert in Claude Code (`timeout` 5 seconden)
+- `claude-skill/better-dutchie/SKILL.md` en `claude-skill/better-dutchie.zip` — zelfstandige vaardigheid en kant-en-klaar uploadpakket voor Claude.ai
+- `rules/AGENTS.md` — compacte, altijd-actieve Nederlandse basisregels met strikte scope voor Antigravity en Claude Code
+- `skills/dutchie-improve/SKILL.md` — gebatchte redigeerskill `/dutchie-improve` met directe regelbereikindex, `argument-hint` en platformbewuste links
 - `assets/logo.png` — Fluent Design 2-icoon voor de plugin
 - `scripts/install-plugin.ps1` — installatiescript voor Windows (PowerShell)
 - `scripts/install-plugin.sh` — installatiescript voor macOS en Linux
+- `scripts/build-claude-skill.ps1` — bouwscript voor `claude-skill/better-dutchie.zip` op Windows (PowerShell)
+- `scripts/build-claude-skill.sh` — bouwscript voor `claude-skill/better-dutchie.zip` op macOS en Linux
+- `.gitattributes` — vaste regeleinden voor scripts, hooks en binaire zipbestanden
 - `README.md` — documentatie en installatie-instructies
 - `NOTICE.md` — dit bronvermeldings- en wijzigingsoverzicht
 

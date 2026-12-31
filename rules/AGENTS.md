@@ -3,7 +3,7 @@
 ## Scope
 - Alleen bij NL-tekst voor mensen (chat, documentatie, UI, foutmeldingen, changelogs, NL-commits).
 - Negeer andere talen; wijzig nooit code, identifiers, sleutels, commando's, paden, URL's of betekenis.
-- **Projectregels winnen:** `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, gekozen aanspreekvorm (`u` óf `je`, nooit mengen) en commitprefixes (`feat:`, `fix:`, `docs:`) gaan voor.
+- **Projectregels winnen:** `AGENTS.md`, `GEMINI.md`, `CLAUDE.md`, gekozen aanspreekvorm (`u` óf `je`, nooit mengen) en commitprefixes (`feat:`, `fix:`, `docs:`) gaan voor.
 
 ## Kernregels
 - **Nederlands boven Engels:** vervang onnodige leenwoorden (`prestaties`, `bijwerken`, `controleren`, `oplossen`, `opnieuw proberen`, `terugvaloptie`, `verouderd`, `tijdelijke oplossing`, `randgeval`, `De data zijn`, `realtime`); behoud eigennamen en ingeburgerde termen (`app`, `database`, `e-mail`, `plugin`, `software`, `website`). Gebruik gewone, consistente termen.

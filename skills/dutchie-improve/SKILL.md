@@ -15,7 +15,7 @@ Regelbereiken bij twijfel: 1–6 (`94–198`), 7–11 (`199–246`), 12–14 (`2
 - **Losse tekst (`/dutchie-improve <tekst>`):** herschrijf direct zonder tool-aanroepen. Lever:
   1. **Verbeterde tekst** (direct bruikbaar)
   2. **Belangrijkste wijzigingen** (drie tot zes korte punten)
-- **Eén bestand (`/dutchie-improve <pad>`):** lees het doelbestand (en root `AGENTS.md`/`CLAUDE.md`/`GEMINI.md` als die nog niet bekend zijn) **parallel in één beurt** en pas het bestand direct aan.
+- **Eén bestand (`/dutchie-improve <pad>`):** lees het doelbestand (en root `AGENTS.md`/`GEMINI.md`/`CLAUDE.md` als die nog niet bekend zijn) **parallel in één beurt** en pas het bestand direct aan.
 - **Map of heel project (`/dutchie-improve` of `/dutchie-improve <map>`):**
   1. Inventariseer kandidaatbestanden met Nederlandse tekst (`README*.md`, `CHANGELOG.md`, `docs/**/*.md`, UI-/taalbestanden zoals `Data/*.json` of `.resx`). Sla `bin/`, `obj/`, `publish/`, `node_modules/`, `dist/`, `.git/`, lockfiles, `LICENSE*`, `COPYING*`, `THIRD_PARTY*` en `references/dutch-style-guide.md` over.
   2. **Meer dan drie bestanden?** Wijzig nog niets. Toon de gevonden bestanden en vraag bevestiging via een keuzekaart (`ask_question` / `AskUserQuestion`) of een korte vraag:
@@ -26,7 +26,7 @@ Regelbereiken bij twijfel: 1–6 (`94–198`), 7–11 (`199–246`), 12–14 (`2
 
 ## 2. Redigeervolgorde en veiligheidsgrenzen
 
-1. **Context eerst:** volg projectregels (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`), behoud de gekozen aanspreekvorm (`u` of `je`) en voeg geen AI-vermeldingen toe (regel 36).
+1. **Context eerst:** volg projectregels (`AGENTS.md`, `GEMINI.md`, `CLAUDE.md`), behoud de gekozen aanspreekvorm (`u` of `je`) en voeg geen AI-vermeldingen toe (regel 36).
 2. **Verbeter in vaste volgorde:**
    - onnodig Engels → natuurlijk Nederlands (behoud eigennamen en ingeburgerde IT-termen)
    - AI-stijl, superlatieven en aanloopzinnen schrappen
@@ -41,6 +41,6 @@ Regelbereiken bij twijfel: 1–6 (`94–198`), 7–11 (`199–246`), 12–14 (`2
 ## 3. Afronding
 
 Geef een compact overzicht in het Nederlands met:
-- gecontroleerde en gewijzigde bestanden als klikbare `[bestandsnaam](file:///...)`-links in Antigravity, of als leesbare relatieve paden in een terminal zoals Claude Code
+- gecontroleerde en gewijzigde bestanden als klikbare `[bestandsnaam](file:///...)`-links in Antigravity (of als leesbare relatieve paden in een terminal)
 - kernverbeteringen per categorie
 - eventuele keuzes die de gebruiker nog zelf moet bepalen

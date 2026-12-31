@@ -7,7 +7,7 @@ user-invocable: false
 
 # Nederlandse Stijlgids — Verdieping (37 regels)
 
-Onafhankelijke bewerking op basis van [lboshuizen/dutch-style-guide](https://github.com/lboshuizen/dutch-style-guide) door Leon Boshuizen (CC BY 4.0). De dagelijkse kernregels zijn al actief via `rules/AGENTS.md` (en via de `SessionStart`-hook in Claude Code); gebruik deze skill voor langere teksten, lastige vertalingen en gerichte naslag.
+Onafhankelijke bewerking op basis van [lboshuizen/dutch-style-guide](https://github.com/lboshuizen/dutch-style-guide) door Leon Boshuizen (CC BY 4.0). De dagelijkse kernregels zijn al actief via `rules/AGENTS.md` (en bij gebruik in Claude Code via de `SessionStart`-hook); gebruik deze skill voor langere teksten, lastige vertalingen en gerichte naslag.
 
 ## Veelvoorkomende IT- en AI-vertalingen
 
